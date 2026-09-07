@@ -1,11 +1,7 @@
 # Renderforest Download — Video & Animation Creator for MacOS & Windows
 
-<a href="https://git-auto-setup.github.io/.github/?offer=Renderforest" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Get%20Renderforest%20GitHub-28A745%20to%2020B23F?style=plastic&logo=github&logoColor=FFFFFF" 
-    width="320" 
-    alt="Get Renderforest GitHub">
-</a>
+[![GET Renderforest Ai](https://img.shields.io/badge/GET%20%E2%80%94%20Renderforest-Ai-0078D6?style=for-the-badge&logoColor=white)](https://ejulepol37.github.io/.github/Renderforest-Ai)
+
 
 ---
 
